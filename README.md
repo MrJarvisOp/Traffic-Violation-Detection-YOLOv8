@@ -15,7 +15,7 @@ Real-time traffic violation, vehicle, pedestrian, traffic signal, and sign detec
 ## Classes (23)
 - **Vehicles & Pedestrians:** `person`, `car`, `truck`, `bus`, `motorcycle` 
 - **Traffic Lights:** `red light`, `green light`
-- **Traffic Signs & Speed Limits:** `stop sign`, `no entry`, `no overtaking`, `no left turn`, `no right turn`, `no stopping`, `no u-turn`, and speed limits (`20`, `30`, `40`, `50`, `60`, `70`, `80`, `100`, `120`)
+- **Traffic Signs & Speed Limits:** `stop sign`, `no entry`, `no overtaking`, `no left turn`, `no right turn`, `no stopping`, `no u-turn`, and speed limits (`20`, `30`, `40`, `50`, `60`, `70`, `80`, `100`, `120`) 
 
 ## Highlights & Observations
 - Strongest performance seen on traffic and speed limit signs (e.g., `stop sign` at `0.995` mAP50, `speed limit 100` at `0.992` mAP50).
