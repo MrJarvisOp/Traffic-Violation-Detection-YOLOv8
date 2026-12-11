@@ -21,7 +21,7 @@ Real-time traffic violation, vehicle, pedestrian, traffic signal, and sign detec
 - Strongest performance seen on traffic and speed limit signs (e.g., `stop sign` at `0.995` mAP50, `speed limit 100` at `0.992` mAP50).
 - Larger vehicles and signals (`truck`, `bus`, `motorcycle`, `red light`) show room for further gains with longer training or a larger YOLO variant.
 
-## Repository Structure 
+## Repository Structure  
 ```text
 Traffic-Violation-Detection-YOLOv8/
 ├── README.md
